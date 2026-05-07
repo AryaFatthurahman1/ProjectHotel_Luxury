@@ -36,7 +36,7 @@ $articles = portal_rows(
         body { font-family: 'Montserrat', sans-serif; background-color: #0a0a0a; color: #f3f4f6; }
         h1, h2, h3, .font-serif { font-family: 'Cinzel', serif; }
         .gold-gradient { background: linear-gradient(135deg, #d4af37 0%, #aa7c11 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .glass-dark { background: rgba(20, 20, 20, 0.7); backdrop-filter: blur(16px); border: 1px solid rgba(212, 175, 55, 0.15); }
+        .glass-dark { background: rgba(20, 20, 20, 0.7); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border: 1px solid rgba(212, 175, 55, 0.15); }
     </style>
 </head>
 <body class="antialiased selection:bg-yellow-600 selection:text-black">
